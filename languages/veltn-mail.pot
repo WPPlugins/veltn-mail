@@ -1,0 +1,64 @@
+# Translation template for Veltn Mail
+# Copyright (C) 2026 Veltn
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Veltn Mail 1.0.0\n"
+"Report-Msgid-Bugs-To: https://veltn.com/support\n"
+"POT-Creation-Date: 2026-12-16 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: Veltn\n"
+"X-Domain: veltn-mail\n"
+
+msgid "Veltn Mail Enterprise is active. You can safely deactivate Veltn Mail — all your emails and mailbox settings are preserved."
+msgstr ""
+
+msgid "Administrator privileges required."
+msgstr ""
+
+msgid "Security check failed. Please refresh the page."
+msgstr ""
+
+msgid "Connect Your Email Account"
+msgstr ""
+
+msgid "Privacy Shield (Strip Tracking Pixels)"
+msgstr ""
+
+msgid "Delete all data on uninstall"
+msgstr ""
+
+msgid "Veltn Mail Enterprise"
+msgstr ""
+
+msgid "Buy Veltn Mail Enterprise"
+msgstr ""
+
+msgid "View Full Features"
+msgstr ""
+
+msgid "Open Inbox"
+msgstr ""
+
+msgid "Go Pro"
+msgstr ""
+
+msgid "Display Name"
+msgstr ""
+
+msgid "Email Address *"
+msgstr ""
+
+msgid "IMAP Host *"
+msgstr ""
+
+msgid "SMTP Host *"
+msgstr ""
+
+msgid "Settings saved."
+msgstr ""
+
+msgid "Email sent!"
+msgstr ""
